@@ -1,0 +1,28 @@
+/* Shared shell: page-specific CSS controls the content spacing. */
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background: #f5f7fb;
+  color: #172554;
+  font-family: Arial, Helvetica, sans-serif;
+  align-items: stretch;
+}
+
+.dashboard-layout-main {
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 0;
+}
+
+@media (max-width: 750px) {
+  .dashboard-layout {
+    flex-direction: column;
+  }
+  .dashboard-layout-main {
+    min-height: auto;
+    width: 100%;
+  }
+}

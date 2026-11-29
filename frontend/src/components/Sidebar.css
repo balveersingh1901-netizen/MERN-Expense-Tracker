@@ -1,0 +1,116 @@
+
+.app-sidebar {
+  width: 250px;
+  min-width: 250px;
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 25px 18px;
+  background: #172554;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.app-sidebar h2 {
+  margin: 0 0 35px;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.app-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.app-sidebar nav a,
+.app-sidebar-bottom a {
+  color: #dbeafe;
+  text-decoration: none;
+  padding: 13px 15px;
+  border-radius: 9px;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.app-sidebar nav a:hover,
+.app-sidebar nav a.active,
+.app-sidebar-bottom a:hover {
+  background: #2563eb;
+  color: white;
+}
+
+.app-sidebar-bottom {
+  margin-top: auto;
+}
+
+@media (max-width: 750px) {
+  .app-sidebar {
+    width: 100%;
+    min-width: 0;
+    min-height: auto;
+    padding: 15px;
+  }
+
+  .app-sidebar h2 {
+    margin: 0 0 15px;
+  }
+
+  .app-sidebar nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .app-sidebar nav a {
+    flex: 1 1 auto;
+    text-align: center;
+    padding: 10px 8px;
+    font-size: 12px;
+  }
+
+  .app-sidebar-bottom {
+    margin-top: 10px;
+  }
+}
+
+
+/* STAGE 3 — sidebar polish */
+.app-sidebar {
+  position: relative;
+  z-index: 2;
+  box-shadow: 4px 0 18px rgba(23, 37, 84, 0.08);
+}
+.app-sidebar h2 {
+  letter-spacing: -0.4px;
+}
+.app-sidebar nav a,
+.app-sidebar-bottom a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  box-sizing: border-box;
+}
+.app-sidebar nav a.active {
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+}
+.app-sidebar nav a:hover,
+.app-sidebar-bottom a:hover {
+  background: #1d4ed8;
+  color: #ffffff;
+}
+@media (max-width: 750px) {
+  .app-sidebar {
+    box-shadow: 0 4px 14px rgba(23, 37, 84, 0.08);
+  }
+  .app-sidebar nav a {
+    justify-content: center;
+  }
+}
+
+.sidebar-user { color: #bfdbfe; font-size: 13px; margin: -22px 0 24px; padding: 0 14px; overflow-wrap: anywhere; }
+.sidebar-logout { display:block; width:100%; border:0; background:transparent; color:#dbeafe; text-align:left; text-decoration:none; padding:13px 15px; border-radius:8px; font:inherit; font-size:14px; cursor:pointer; transition:.2s ease; }
+.sidebar-logout:hover { background:#2563eb; color:white; }

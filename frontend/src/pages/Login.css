@@ -1,0 +1,375 @@
+* {
+  box-sizing: border-box;
+}
+
+.login-page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  overflow: hidden;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ================= LEFT SIDE ================= */
+
+.login-left {
+  width: 47%;
+  min-height: 100vh;
+  background: #ffffff;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 32px;
+}
+
+.login-container {
+  width: 78%;
+  max-width: 500px;
+  margin: 0 auto;
+  transform: scale(0.90);
+  transform-origin: top center;
+}
+
+.login-title {
+  color: #5638e8;
+  font-size: 34px;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.login-container h2 {
+  color: #171a2b;
+  font-size: 28px;
+  margin: 0 0 10px;
+}
+
+.login-subtitle {
+  color: #777b8d;
+  font-size: 17px;
+  margin: 0 0 22px;
+}
+
+/* ================= FORM ================= */
+
+.login-form {
+  width: 100%;
+}
+
+.form-group {
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  display: block;
+  color: #25283a;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.login-form input[type="email"],
+.login-form input[type="password"] {
+  width: 100%;
+  height: 64px;
+  padding: 0 20px;
+  border: 1px solid #d5dbea;
+  border-radius: 14px;
+  font-size: 18px;
+  outline: none;
+}
+
+.login-form input[type="email"]:focus,
+.login-form input[type="password"]:focus {
+  border-color: #6545ed;
+}
+
+.login-form input::placeholder {
+  color: #a5a8b5;
+}
+
+/* ================= OPTIONS ================= */
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 2px 0 24px;
+  font-size: 14px;
+}
+
+.login-options label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #777b8d;
+  cursor: pointer;
+}
+
+.login-options label input {
+  width: 16px;
+  height: 16px;
+}
+
+.login-options span {
+  color: #5b3ee7;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ================= LOGIN BUTTON ================= */
+
+.login-button {
+  width: 100%;
+  height: 58px;
+  border: none;
+  border-radius: 14px;
+  background: #5b3ee7;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.login-button:hover {
+  background: #4d31d3;
+}
+
+/* ================= OR DIVIDER ================= */
+
+.or-divider {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 18px 0;
+  color: #a0a3b0;
+  font-size: 15px;
+}
+
+.or-divider::before,
+.or-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #e1e3eb;
+}
+
+/* ================= GOOGLE BUTTON ================= */
+
+.google-button {
+  width: 100%;
+  height: 56px;
+  border: 1px solid #d8dbe5;
+  border-radius: 14px;
+  background: white;
+  color: #333647;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.google-button:hover {
+  background: #f8f8fb;
+}
+
+/* ================= SIGN UP ================= */
+
+.signup-text {
+  text-align: center;
+  color: #777b8d;
+  font-size: 15px;
+  margin-top: 10px;
+}
+
+.signup-text span {
+  color: #5b3ee7;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ================= RIGHT SIDE ================= */
+
+.login-right {
+  width: 53%;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 15% 85%,
+      rgba(125, 95, 255, 0.55),
+      transparent 28%
+    ),
+    linear-gradient(
+      135deg,
+      #6048ef 0%,
+      #5938e9 45%,
+      #4526d4 100%
+    );
+
+  color: white;
+}
+
+/* ================= DECORATIVE CIRCLES ================= */
+
+.decor-circle {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.circle-one {
+  width: 420px;
+  height: 420px;
+  top: -170px;
+  right: -130px;
+}
+
+.circle-two {
+  width: 300px;
+  height: 300px;
+  bottom: -130px;
+  left: -100px;
+}
+
+.circle-three {
+  width: 180px;
+  height: 180px;
+  top: 42%;
+  right: -80px;
+}
+
+/* ================= RIGHT CONTENT ================= */
+
+.illustration-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  min-height: 100vh;
+  padding: 80px 8%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-icon {
+  width: 72px;
+  height: 72px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 38px;
+  margin-bottom: 25px;
+}
+
+.illustration-content h2 {
+  font-size: 44px;
+  line-height: 1.15;
+  margin: 0;
+  font-weight: 700;
+}
+
+.illustration-content > p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.78);
+  margin: 22px 0 45px;
+}
+
+/* ================= FEATURES ================= */
+
+.features-card {
+  width: 90%;
+  max-width: 650px;
+  padding: 28px 20px;
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 24px;
+
+  backdrop-filter: blur(12px);
+}
+
+.feature {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.feature-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.16);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.feature h3 {
+  margin: 0 0 7px;
+  font-size: 17px;
+}
+
+.feature p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+  .login-page {
+    flex-direction: column;
+    overflow: auto;
+  }
+
+  .login-left,
+  .login-right {
+    width: 100%;
+  }
+
+  .login-left {
+    min-height: auto;
+    padding: 50px 0;
+  }
+
+  .login-right {
+    min-height: 700px;
+  }
+
+  .illustration-content {
+    min-height: 700px;
+  }
+}
+
+@media (max-width: 600px) {
+  .login-container {
+    width: 88%;
+  }
+
+  .illustration-content h2 {
+    font-size: 34px;
+  }
+
+  .features-card {
+    flex-direction: column;
+    gap: 25px;
+  }
+}
+.auth-error { color: #b91c1c; font-size: 13px; margin: 8px 0; }
+.login-button:disabled, .create-account-button:disabled { opacity: .65; cursor: not-allowed; }

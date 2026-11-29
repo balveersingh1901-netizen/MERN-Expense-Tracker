@@ -1,0 +1,466 @@
+/* ============================= */
+/* EXPENSE PAGE */
+/* ============================= */
+
+.expense-page {
+  min-height: 100vh;
+  display: flex;
+  background:
+    radial-gradient(circle at 85% 20%, #eff6ff 0%, transparent 28%),
+    #f5f7fb;
+  color: #172554;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* ============================= */
+/* SIDEBAR */
+/* ============================= */
+
+.expense-sidebar {
+  width: 235px;
+  min-height: 100vh;
+  padding: 28px 18px;
+  box-sizing: border-box;
+  background: linear-gradient(180deg, #2563eb, #172554);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.expense-sidebar h2 {
+  margin: 0 8px 38px;
+  font-size: 22px;
+}
+
+.expense-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.expense-sidebar nav a,
+.expense-sidebar-bottom a {
+  padding: 13px 14px;
+  border-radius: 10px;
+  color: rgba(255, 255, 255, 0.82);
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.expense-sidebar nav a:hover,
+.expense-sidebar nav a.active {
+  background: rgba(255, 255, 255, 0.16);
+  color: white;
+}
+
+.expense-sidebar-bottom {
+  margin-top: auto;
+}
+
+.expense-sidebar-bottom a:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+
+/* ============================= */
+/* MAIN */
+/* ============================= */
+
+.expense-main {
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+  padding: 30px 35px;
+  box-sizing: border-box;
+}
+
+
+/* ============================= */
+/* PAGE HEADER */
+/* ============================= */
+
+.expense-page-header {
+  margin-bottom: 20px;
+}
+
+.expense-page-header h1 {
+  margin: 0 0 5px;
+  font-size: 30px;
+}
+
+.expense-page-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+
+/* ============================= */
+/* CARD */
+/* ============================= */
+
+.expense-card {
+  width: 600px;
+  max-width: 100%;
+  padding: 24px 42px 25px;
+  box-sizing: border-box;
+  background: white;
+  border: 1px solid #dbeafe;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.06);
+}
+
+.expense-icon-large {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #ffecef;
+  color: #df4967;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.expense-card h2 {
+  margin: 0;
+  text-align: center;
+  font-size: 24px;
+}
+
+.expense-description {
+  margin: 5px 0 17px;
+  text-align: center;
+  color: #64748b;
+  font-size: 12px;
+}
+
+
+/* ============================= */
+/* FORM */
+/* ============================= */
+
+.expense-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.expense-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.expense-field label {
+  color: #1e293b;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.expense-field input,
+.expense-field select,
+.expense-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #d2d6e5;
+  border-radius: 9px;
+  background: white;
+  color: #1e293b;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.expense-field input,
+.expense-field select {
+  height: 40px;
+  padding: 0 13px;
+}
+
+.expense-field textarea {
+  height: 62px;
+  padding: 9px 13px;
+  resize: none;
+}
+
+.expense-field input:hover,
+.expense-field select:hover,
+.expense-field textarea:hover {
+  border-color: #b8bed1;
+}
+
+.expense-field input:focus,
+.expense-field select:focus,
+.expense-field textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.expense-field input::placeholder,
+.expense-field textarea::placeholder {
+  color: #94a3b8;
+}
+
+
+/* ============================= */
+/* AMOUNT */
+/* ============================= */
+
+.expense-field .amount-input {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  box-sizing: border-box;
+  border: 1px solid #d2d6e5;
+  border-radius: 9px;
+  background: white;
+}
+
+.expense-field .amount-input:focus-within {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.expense-field .amount-input span {
+  width: 43px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-right: 1px solid #e2e8f0;
+  color: #df4967;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.expense-field .amount-input input {
+  flex: 1;
+  height: 100%;
+  border: none;
+  outline: none;
+  box-shadow: none;
+  padding: 0 13px;
+}
+
+
+/* ============================= */
+/* BUTTON */
+/* ============================= */
+
+.add-expense-button {
+  width: 100%;
+  height: 43px;
+  margin-top: 3px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 7px 17px rgba(37, 99, 235, 0.16);
+  transition: 0.2s ease;
+}
+
+.add-expense-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 21px rgba(37, 99, 235, 0.20);
+}
+
+
+/* ============================= */
+/* MOBILE */
+/* ============================= */
+
+@media (max-width: 750px) {
+
+  .expense-page {
+    flex-direction: column;
+  }
+
+  .expense-sidebar {
+    width: 100%;
+    min-height: auto;
+    padding: 15px;
+  }
+
+  .expense-sidebar h2 {
+    margin: 0 8px 15px;
+  }
+
+  .expense-sidebar nav {
+    flex-direction: row;
+  }
+
+  .expense-sidebar nav a {
+    flex: 1;
+    text-align: center;
+    padding: 10px 5px;
+    font-size: 12px;
+  }
+
+  .expense-sidebar-bottom {
+    display: none;
+  }
+
+  .expense-main {
+    min-height: auto;
+    padding: 22px 18px;
+  }
+}
+
+@media (max-width: 500px) {
+
+  .expense-page-header h1 {
+    font-size: 25px;
+  }
+
+  .expense-card {
+    padding: 20px 20px 22px;
+  }
+}
+
+/* Expense form + saved entries layout */
+
+.expense-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  width: 100%;
+}
+
+.expense-card {
+  flex: 0 0 600px;
+}
+
+.saved-expense-section {
+  flex: 1;
+  min-width: 320px;
+  max-width: 500px;
+  margin-top: 0;
+  padding: 24px;
+  border: 1px solid #dbeafe;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.06);
+
+  max-height: calc(100vh - 145px);
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.saved-expense-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.saved-expense-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 12px;
+  margin-bottom: 0;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #f8fafc;
+}
+
+.saved-expense-details {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.saved-expense-details strong {
+  color: #1e293b;
+  font-size: 13px;
+}
+
+.saved-expense-details span {
+  color: #64748b;
+  font-size: 11px;
+}
+
+.saved-expense-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.saved-expense-right > strong {
+  color: #df4967;
+  font-size: 13px;
+}
+
+.saved-expense-right button {
+  height: 28px;
+  padding: 0 10px;
+  border: 1px solid #f2c5ce;
+  border-radius: 7px;
+  background: #fff5f6;
+  color: #d94b68;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.saved-expense-right button:hover {
+  background: #d94b68;
+  color: white;
+}
+
+.saved-expense-section::-webkit-scrollbar {
+  width: 6px;
+}
+
+.saved-expense-section::-webkit-scrollbar-thumb {
+  background: #bfdbfe;
+  border-radius: 10px;
+}
+
+.saved-expense-section::-webkit-scrollbar-track {
+  background: #f8fafc;
+  border-radius: 10px;
+}
+
+@media (max-width: 1100px) {
+  .expense-content {
+    flex-direction: column;
+  }
+
+  .expense-card {
+    flex: none;
+    width: 600px;
+    max-width: 100%;
+  }
+
+  .saved-expense-section {
+    width: 600px;
+    max-width: 100%;
+    max-height: 400px;
+  }
+}
+
+/* STAGE 3 — shared navy and blue theme */
+.expense-main {
+  width: 100%;
+  background: #f5f7fb;
+  color: #172554;
+  overflow: visible;
+}
+.expense-card,
+.saved-expense-section {
+  border-color: #e2e8f0;
+  box-shadow: 0 4px 16px rgba(23, 37, 84, 0.05);
+}
